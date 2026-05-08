@@ -10,17 +10,6 @@ Séance 2 : ScrollView statique → Séance 3 : List + Store + Recherche
 
 ---
 
-## Sommaire
-
-| Étape | Titre | Durée | Ce que vous allez produire |
-|-------|-------|-------|----------------------------|
-| Prérequis | Vérifier le projet | 5 min | Le projet de la séance 2 fonctionnel |
-| 3.1 | Liste de recettes | 45 min | Une `List` avec `swipeActions` favori |
-| 3.2 | RecipeStore observable | 30 min | Une `class @Observable` partagée |
-| 3.3 | Barre de recherche | 45 min | `.searchable()` + filtrage par titre + ingrédient |
-| FAQ | Problèmes courants | — | Solutions aux blocages |
-
----
 
 ## Prérequis — Vérifier votre projet
 
@@ -30,7 +19,6 @@ Avant de commencer, vous devez avoir :
 2. Les fichiers : `Recipe.swift`, `MockData.swift`, `RecipeCardView.swift`, `ContentView.swift`.
 3. La galerie de cartes (5 recettes scrollables) qui s'affiche correctement.
 
-Si quelque chose manque, récupérez-le dans `Code/Seance_02/` du dépôt du cours.
 
 > **Vérifier que tout compile** : `Cmd + B`. Si « Build Succeeded », vous êtes prêt·e.
 
